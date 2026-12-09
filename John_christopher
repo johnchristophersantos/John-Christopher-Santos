@@ -1,0 +1,50 @@
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    int choice;
+
+    cout << "WELCOME TO FOOD MENU" <<endl;
+    cout <<"_______________________"<<endl;
+    
+    cout << "FOOD MENU" << endl;
+    cout << "1. Burger" << endl;
+    cout << "2. Pizza" << endl;
+    cout << "3. Sandwich" << endl;
+    cout << "4. Fries" << endl;
+    cout << "5. Hotdog" << endl;
+    
+    cout << "______________________" << endl;
+    
+    cout << "Please enter your choice: ";
+    cin >> choice; 
+
+    if (choice == 1) 
+    {
+       cout << "You chose Burger" << endl;
+    }
+    else if (choice == 2) 
+    {
+         cout << "You chose Pizza" << endl;
+    }
+    else if (choice == 3) 
+    {
+         cout << "You chose Sandwich" << endl;
+    } 
+    else if (choice == 4) 
+    {
+        cout << "You chose Fries" << endl;
+    }
+    else if (choice == 5) 
+    {
+        cout << "You chose Hotdog" << endl;
+    }
+   else
+    {
+   cout << "Sorry, your choice is not available." << endl;
+    }
+    cout << "Thank you for choosing our food menu!" << endl;
+    
+ return 0;
+}
